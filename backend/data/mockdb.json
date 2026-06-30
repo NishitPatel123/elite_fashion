@@ -1,0 +1,5431 @@
+{
+  "users": [
+    {
+      "_id": "user_admin",
+      "name": "Admin",
+      "email": "admin@elitefashion.com",
+      "phone": "9876543210",
+      "password": "$2b$10$8qLI2Cl3J9y8oAcH3J9EbehH0JUS8zKkJiaxHbgcyhkoAleiZJrJ6",
+      "role": "admin",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-06-17T15:10:01.752Z",
+      "addresses": [],
+      "emailOtpHash": "a940a1bade44eaecd4d4824e8b6c1a7272a47756877000a6373dd5f951d1aac5",
+      "emailOtpExpires": "2026-03-19T06:55:30.151Z",
+      "emailOtpLastSentAt": "2026-03-19T06:50:30.151Z"
+    },
+    {
+      "_id": "1773380721995",
+      "name": "panchal krishna",
+      "email": "krishnapanchal2367@gmail.com",
+      "password": "$2b$10$qwH95uC1nMAKcCk8nM8hduBEaF1fPgcA49J0DVQsU1OqTMJbzEuIq",
+      "phone": "9499826467",
+      "role": "user",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:45:21.995Z",
+      "updatedAt": "2026-03-25T05:19:02.541Z",
+      "addresses": [
+        {
+          "_id": "1773380835969",
+          "fullName": "panchal krishna",
+          "phone": "9499826467",
+          "addressLine1": "2008, bank road, ",
+          "addressLine2": "bhavsarvad",
+          "city": "mahemadabad",
+          "state": "gujarat",
+          "pincode": "387130",
+          "isDefault": false
+        }
+      ],
+      "emailOtpHash": null,
+      "emailOtpExpires": null,
+      "emailOtpLastSentAt": null,
+      "isVerified": true,
+      "loginOtpHash": "6e2f746a5a5813fe93610e6af056743d807de7b79816cf23f0b73b04942012d7",
+      "loginOtpExpires": "2026-03-25T05:24:02.537Z",
+      "loginOtpLastSentAt": "2026-03-25T05:19:02.539Z"
+    },
+    {
+      "_id": "1773381106796",
+      "name": "Test User",
+      "email": "testuser+1@example.com",
+      "password": "$2b$10$LfpXOOCmDdTqykvnOp5a..39KxixV3CpikOYBoDFEGrMSyTWtIGJq",
+      "phone": "9999999999",
+      "role": "user",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:51:46.796Z",
+      "updatedAt": "2026-03-13T05:51:46.796Z"
+    },
+    {
+      "_id": "1773724639771",
+      "name": "Test User",
+      "email": "test@example.com",
+      "password": "$2b$10$0yeJCAjBCsBSM3kOl3879eirkJ9uRDTSakHjiG5iJGtBtl8cFcray",
+      "phone": "9999999999",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "emailOtpHash": "035b6a84c7f165d8a7a4b640e9c205bb9ebf6d5d1e2f5f44ae1c9cd0787f9a8a",
+      "emailOtpExpires": "2026-03-17T05:22:19.653Z",
+      "emailOtpLastSentAt": "2026-03-17T05:17:19.770Z",
+      "createdAt": "2026-03-17T05:17:19.772Z",
+      "updatedAt": "2026-03-17T05:17:19.772Z"
+    },
+    {
+      "_id": "1773724653130",
+      "name": "Test User",
+      "email": "test3450a8@example.com",
+      "password": "$2b$10$QYV6KTozKiGJiA2kuMSQyeDkvdTurFHeIpvy2b2dlL9lpegZ6o9ru",
+      "phone": "9999999999",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "emailOtpHash": "4bd4feaace132dae2d8d56c3a19ba660b915e065b77947062627754a64e0b9fc",
+      "emailOtpExpires": "2026-03-17T05:22:33.013Z",
+      "emailOtpLastSentAt": "2026-03-17T05:17:33.128Z",
+      "createdAt": "2026-03-17T05:17:33.130Z",
+      "updatedAt": "2026-03-17T05:17:33.130Z"
+    },
+    {
+      "_id": "1773724681744",
+      "name": "Test User",
+      "email": "testb17461@example.com",
+      "password": "$2b$10$m2cFkkdavk2.fEVStVtIKui3nygSCRPDvZIu2gaKSsE4rUWWozsGS",
+      "phone": "9999999999",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "emailOtpHash": "5dead95ee6423f6fb9d035bf812c32cae5f1706e028b485db8210ecc4b0d74cd",
+      "emailOtpExpires": "2026-03-17T05:23:01.618Z",
+      "emailOtpLastSentAt": "2026-03-17T05:18:01.743Z",
+      "createdAt": "2026-03-17T05:18:01.744Z",
+      "updatedAt": "2026-03-17T05:18:01.744Z"
+    },
+    {
+      "_id": "1773724744640",
+      "name": "Test User",
+      "email": "test3e62ed@example.com",
+      "password": "$2b$10$qZbvWQvHrrwhMnka/uaE5e6E8SBl6o1Z86caSePQfnMV5M846mv1u",
+      "phone": "9999999999",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "emailOtpHash": "3e267d03b1b74e9467fecb22011e9c0647529c905bd510a6654bf0f4be4d5121",
+      "emailOtpExpires": "2026-03-17T05:24:04.530Z",
+      "emailOtpLastSentAt": "2026-03-17T05:19:04.639Z",
+      "createdAt": "2026-03-17T05:19:04.641Z",
+      "updatedAt": "2026-03-17T05:19:04.641Z"
+    },
+    {
+      "_id": "1773811777787",
+      "name": "krishna ",
+      "email": "kp375012@gmail.com",
+      "password": "$2b$10$PDFGBUb46.fYnUS3Xd7dGu8HisIqhbecbaN1JDcEJiKQs8coKjWse",
+      "phone": "9499826467",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "emailOtpHash": "d4dd2bb8af344a6007e56f1c0801aaa6bcc0226dc24ea84405a4de03f3513acb",
+      "emailOtpExpires": "2026-03-19T19:10:05.047Z",
+      "emailOtpLastSentAt": "2026-03-19T19:05:05.047Z",
+      "createdAt": "2026-03-18T05:29:37.787Z",
+      "updatedAt": "2026-03-19T19:05:05.049Z"
+    },
+    {
+      "_id": "1773903767753",
+      "name": "Otp Mail Check",
+      "email": "otp-check-20260319123245@example.com",
+      "password": "$2b$10$P9P.S1To5O/9NNhRyMD.YO4zi0sfxQQZLwy6m7Sj0V7s5kG2RseEu",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "createdAt": "2026-03-19T07:02:47.753Z",
+      "updatedAt": "2026-03-19T07:02:47.758Z",
+      "emailOtpHash": "74fcb512e500c314a3ef2d5dc2dc4c9681890aa8164d0dcf6bacef51796b3299",
+      "emailOtpExpires": "2026-03-19T07:07:47.756Z",
+      "emailOtpLastSentAt": "2026-03-19T07:02:47.756Z"
+    },
+    {
+      "_id": "1774173252811",
+      "name": "Probe User",
+      "email": "probe-1774173252451@example.com",
+      "password": "$2b$10$IS9Ci87ILFK726obic8TOOokrs/EefPrkRhfnwUrM6Tjzsf7IWzg2",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "createdAt": "2026-03-22T09:54:12.811Z",
+      "updatedAt": "2026-03-22T09:54:12.814Z",
+      "emailOtpHash": "09030ecd3cf3db910d676759167497e1c9e3d591455e49f1a8c86198e0907f61",
+      "emailOtpExpires": "2026-03-22T09:59:12.812Z",
+      "emailOtpLastSentAt": "2026-03-22T09:54:12.812Z"
+    },
+    {
+      "_id": "1774173295991",
+      "name": "Probe User",
+      "email": "probe-1774173295610@example.com",
+      "password": "$2b$10$ILIhXLOqRwsrqSuM2ecv..LqJI5FHlxHFhgXS1vQ2rC.ALl8WSy/.",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "createdAt": "2026-03-22T09:54:55.991Z",
+      "updatedAt": "2026-03-22T09:54:55.995Z",
+      "emailOtpHash": "3e776505aaddfa8fd2cb784a557f3e3b78ab906b4a63d4ba94092be814a630b7",
+      "emailOtpExpires": "2026-03-22T09:59:55.993Z",
+      "emailOtpLastSentAt": "2026-03-22T09:54:55.993Z"
+    },
+    {
+      "_id": "1774173791668",
+      "name": "Presentation User",
+      "email": "presentation-1774173790311@example.com",
+      "password": "$2b$10$2FJ29H4gZWG77rVhmId69Ovyf9i/4e2BZrHdH6.3OPoYRFkvaBZ3q",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": true,
+      "createdAt": "2026-03-22T10:03:11.668Z",
+      "updatedAt": "2026-03-22T10:03:15.461Z",
+      "emailOtpHash": null,
+      "emailOtpExpires": null,
+      "emailOtpLastSentAt": null,
+      "addresses": [
+        {
+          "_id": "1774173795460",
+          "fullName": "Presentation User",
+          "phone": "9876543210",
+          "addressLine1": "12 Demo Street",
+          "addressLine2": "Near City Center",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "pincode": "380001",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "_id": "1774173884924",
+      "name": "Presentation User",
+      "email": "presentation-1774173883706@example.com",
+      "password": "$2b$10$JaUbZ5R2eDQDQ4lsxjm87ejo90GcXvcWtCgzd6Ji.DUEeHPrGQZje",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": true,
+      "createdAt": "2026-03-22T10:04:44.924Z",
+      "updatedAt": "2026-03-22T10:04:48.715Z",
+      "emailOtpHash": null,
+      "emailOtpExpires": null,
+      "emailOtpLastSentAt": null,
+      "addresses": [
+        {
+          "_id": "1774173888713",
+          "fullName": "Presentation User",
+          "phone": "9876543210",
+          "addressLine1": "12 Demo Street",
+          "addressLine2": "Near City Center",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "pincode": "380001",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "_id": "1774173967920",
+      "name": "Presentation User",
+      "email": "presentation-1774173966254@example.com",
+      "password": "$2b$10$jTGM9TWwKAJEnc4tQ.BAoezyjiSfzc4iLV7UWd/e90rUEEhs6c..6",
+      "phone": "9876543210",
+      "role": "user",
+      "isActive": true,
+      "isVerified": true,
+      "createdAt": "2026-03-22T10:06:07.920Z",
+      "updatedAt": "2026-03-22T10:06:11.794Z",
+      "emailOtpHash": null,
+      "emailOtpExpires": null,
+      "emailOtpLastSentAt": null,
+      "addresses": [
+        {
+          "_id": "1774173971793",
+          "fullName": "Presentation User",
+          "phone": "9876543210",
+          "addressLine1": "12 Demo Street",
+          "addressLine2": "Near City Center",
+          "city": "Ahmedabad",
+          "state": "Gujarat",
+          "pincode": "380001",
+          "isDefault": true
+        }
+      ]
+    },
+    {
+      "_id": "1781768712148",
+      "name": "Nishit Patel",
+      "email": "patelnishit2508@gmail.com",
+      "password": "$2b$10$5WcSwOUmNy3SPBXtPAkCyuE.FrUxY9w1BZs4LLbPcq9IuiHEF6x6e",
+      "phone": "+916354308368",
+      "role": "user",
+      "isActive": true,
+      "isVerified": false,
+      "createdAt": "2026-06-18T07:45:12.148Z",
+      "updatedAt": "2026-06-18T07:45:12.158Z",
+      "emailOtpHash": "b2a7f9e3817dc404f8430ef0fe40a49207ef7809167f8c58de30b257d88024c2",
+      "emailOtpExpires": "2026-06-18T07:50:12.155Z",
+      "emailOtpLastSentAt": "2026-06-18T07:45:12.155Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "prod_1",
+      "name": "Premium Cotton T-Shirt",
+      "description": "Comfortable premium cotton t-shirt with modern fit",
+      "price": 1299,
+      "discountPrice": 999,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-1.avif"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy"
+      ],
+      "stock": 100,
+      "rating": 4.5,
+      "numReviews": 15,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_2",
+      "name": "Slim Fit Denim Jeans",
+      "description": "Classic slim fit denim jeans with stretch comfort",
+      "price": 2499,
+      "discountPrice": 1999,
+      "category": "cat_men",
+      "brand": "Elite Denim",
+      "images": [
+        "/images/collections/men/men-2.avif"
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "stock": 80,
+      "rating": 4.3,
+      "numReviews": 25,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_3",
+      "name": "Elegant Summer Dress",
+      "description": "Beautiful floral summer dress perfect for any occasion",
+      "price": 3999,
+      "discountPrice": 2999,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-1.jpg"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Floral",
+        "Blue",
+        "Pink"
+      ],
+      "stock": 50,
+      "rating": 4.8,
+      "numReviews": 42,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_4",
+      "name": "Classic Leather Wallet",
+      "description": "Genuine leather wallet with multiple card slots",
+      "price": 1499,
+      "discountPrice": 999,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/1.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "stock": 150,
+      "rating": 4.6,
+      "numReviews": 88,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_5",
+      "name": "Premium Sneakers",
+      "description": "Comfortable premium sneakers for everyday wear",
+      "price": 3999,
+      "discountPrice": 2999,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/1.jpg"
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "stock": 60,
+      "rating": 4.7,
+      "numReviews": 34,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_6",
+      "name": "Kids Cartoon T-Shirt",
+      "description": "Cute cartoon printed t-shirt for kids",
+      "price": 699,
+      "discountPrice": 499,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/1.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Yellow"
+      ],
+      "stock": 100,
+      "rating": 4.6,
+      "numReviews": 52,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "prod_7",
+      "name": "Formal Blazer",
+      "description": "Premium formal blazer for professional look",
+      "price": 5999,
+      "discountPrice": 4499,
+      "category": "cat_men",
+      "brand": "Elite Formal",
+      "images": [
+        "/images/collections/men/men-3.avif"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Grey"
+      ],
+      "stock": 40,
+      "rating": 4.8,
+      "numReviews": 65,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_8",
+      "name": "Polo T-Shirt",
+      "description": "Classic polo t-shirt with collar",
+      "price": 1499,
+      "discountPrice": 1099,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-4.avif"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Green",
+        "White"
+      ],
+      "stock": 120,
+      "rating": 4.2,
+      "numReviews": 32,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_9",
+      "name": "Casual Button Down Shirt",
+      "description": "Stylish casual shirt perfect for modern men",
+      "price": 1799,
+      "discountPrice": 1299,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-5.avif"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Pink"
+      ],
+      "stock": 90,
+      "rating": 4.4,
+      "numReviews": 20,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_10",
+      "name": "Designer Saree",
+      "description": "Elegant designer saree with embroidery",
+      "price": 8999,
+      "discountPrice": 6999,
+      "category": "cat_women",
+      "brand": "Elite Traditional",
+      "images": [
+        "/images/collections/women/f-10.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Green",
+        "Purple"
+      ],
+      "stock": 25,
+      "rating": 4.9,
+      "numReviews": 78,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_11",
+      "name": "Kurti Set",
+      "description": "Comfortable kurti with palazzo pants",
+      "price": 2499,
+      "discountPrice": 1899,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-2.jpg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Yellow",
+        "Pink",
+        "Blue"
+      ],
+      "stock": 60,
+      "rating": 4.5,
+      "numReviews": 45,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_12",
+      "name": "Western Top",
+      "description": "Trendy western top for casual wear",
+      "price": 1799,
+      "discountPrice": 1299,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-3.jpg"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Maroon"
+      ],
+      "stock": 75,
+      "rating": 4.3,
+      "numReviews": 28,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_13",
+      "name": "Kids Denim Jeans",
+      "description": "Comfortable denim jeans for active kids",
+      "price": 1299,
+      "discountPrice": 899,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/10.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "stock": 80,
+      "rating": 4.4,
+      "numReviews": 38,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_14",
+      "name": "Kids Party Dress",
+      "description": "Beautiful party dress for special occasions",
+      "price": 1999,
+      "discountPrice": 1499,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/11.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Pink",
+        "Purple",
+        "White"
+      ],
+      "stock": 45,
+      "rating": 4.7,
+      "numReviews": 41,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_15",
+      "name": "Running Shoes",
+      "description": "Lightweight running shoes for sports",
+      "price": 3499,
+      "discountPrice": 2699,
+      "category": "cat_shoes",
+      "brand": "Elite Sports",
+      "images": [
+        "/images/collections/shoes/10.jpg"
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Black"
+      ],
+      "stock": 70,
+      "rating": 4.7,
+      "numReviews": 82,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_16",
+      "name": "Formal Shoes",
+      "description": "Classic formal shoes for office wear",
+      "price": 4999,
+      "discountPrice": 3999,
+      "category": "cat_shoes",
+      "brand": "Elite Formal",
+      "images": [
+        "/images/collections/shoes/11.jpg"
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "stock": 55,
+      "rating": 4.5,
+      "numReviews": 71,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_17",
+      "name": "Casual Loafers",
+      "description": "Comfortable loafers for everyday wear",
+      "price": 2999,
+      "discountPrice": 2299,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/12.jpg"
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Brown",
+        "Tan",
+        "Black"
+      ],
+      "stock": 65,
+      "rating": 4.4,
+      "numReviews": 48,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T05:58:23.278Z",
+      "updatedAt": "2026-03-13T05:58:23.278Z"
+    },
+    {
+      "_id": "prod_18",
+      "name": "Men Classic Tee 01",
+      "description": "Men classic tee crafted for everyday comfort and modern style.",
+      "price": 4899,
+      "discountPrice": 4409,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-6.jpg"
+      ],
+      "sizes": [
+        "XXL",
+        "S",
+        "L",
+        "M"
+      ],
+      "colors": [
+        "White",
+        "Maroon",
+        "Black"
+      ],
+      "stock": 81,
+      "rating": 3.8,
+      "numReviews": 75,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-19T11:31:48.182Z"
+    },
+    {
+      "_id": "prod_19",
+      "name": "Men Polo Shirt 02",
+      "description": "Men polo shirt crafted for everyday comfort and modern style.",
+      "price": 1099,
+      "discountPrice": 989,
+      "category": "cat_men",
+      "brand": "Civic Co",
+      "images": [
+        "/images/collections/men/men-7.jpg"
+      ],
+      "sizes": [
+        "XXL",
+        "XL",
+        "S",
+        "M"
+      ],
+      "colors": [
+        "Black",
+        "Grey",
+        "White"
+      ],
+      "stock": 149,
+      "rating": 3.9,
+      "numReviews": 64,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_20",
+      "name": "Men Oxford Shirt 03",
+      "description": "Men oxford shirt crafted for everyday comfort and modern style.",
+      "price": 4599,
+      "discountPrice": 3679,
+      "category": "cat_men",
+      "brand": "Northline",
+      "images": [
+        "/images/collections/men/men-1.avif"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "S",
+        "XL"
+      ],
+      "colors": [
+        "Navy",
+        "Beige",
+        "White"
+      ],
+      "stock": 60,
+      "rating": 4.7,
+      "numReviews": 6,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_21",
+      "name": "Men Linen Shirt 04",
+      "description": "Men linen shirt crafted for everyday comfort and modern style.",
+      "price": 3299,
+      "discountPrice": 2969,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-2.avif"
+      ],
+      "sizes": [
+        "S",
+        "XL",
+        "XXL",
+        "M"
+      ],
+      "colors": [
+        "Maroon",
+        "Olive",
+        "Grey"
+      ],
+      "stock": 87,
+      "rating": 4.2,
+      "numReviews": 93,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_22",
+      "name": "Men Henley Tee 05",
+      "description": "Men henley tee crafted for everyday comfort and modern style.",
+      "price": 6199,
+      "discountPrice": 4959,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-3.avif"
+      ],
+      "sizes": [
+        "M",
+        "S",
+        "XXL",
+        "L"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black"
+      ],
+      "stock": 30,
+      "rating": 4.4,
+      "numReviews": 22,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-19T18:05:46.764Z"
+    },
+    {
+      "_id": "prod_23",
+      "name": "Men Slim Jeans 06",
+      "description": "Men slim jeans crafted for everyday comfort and modern style.",
+      "price": 3799,
+      "discountPrice": 3039,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-4.avif"
+      ],
+      "sizes": [
+        "XXL",
+        "M",
+        "L",
+        "S"
+      ],
+      "colors": [
+        "Maroon",
+        "Beige",
+        "Black"
+      ],
+      "stock": 73,
+      "rating": 4,
+      "numReviews": 95,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_24",
+      "name": "Men Straight Jeans 07",
+      "description": "Men straight jeans crafted for everyday comfort and modern style.",
+      "price": 1899,
+      "discountPrice": 1424,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-5.avif"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "Beige",
+        "Black",
+        "White"
+      ],
+      "stock": 76,
+      "rating": 4.2,
+      "numReviews": 168,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_25",
+      "name": "Men Chino Pants 08",
+      "description": "Men chino pants crafted for everyday comfort and modern style.",
+      "price": 1299,
+      "discountPrice": 1104,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-6.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "M",
+        "XXL",
+        "S"
+      ],
+      "colors": [
+        "Maroon",
+        "Olive",
+        "Beige"
+      ],
+      "stock": 100,
+      "rating": 4.8,
+      "numReviews": 150,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_26",
+      "name": "Men Cargo Pants 09",
+      "description": "Men cargo pants crafted for everyday comfort and modern style.",
+      "price": 2399,
+      "discountPrice": 1919,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-7.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "S",
+        "XXL",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Beige",
+        "Grey"
+      ],
+      "stock": 122,
+      "rating": 4.6,
+      "numReviews": 114,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_27",
+      "name": "Men Jogger 10",
+      "description": "Men jogger crafted for everyday comfort and modern style.",
+      "price": 1799,
+      "discountPrice": 1529,
+      "category": "cat_men",
+      "brand": "Northline",
+      "images": [
+        "/images/collections/men/men-1.avif"
+      ],
+      "sizes": [
+        "XXL",
+        "L",
+        "XL",
+        "S"
+      ],
+      "colors": [
+        "Olive",
+        "Grey",
+        "Beige"
+      ],
+      "stock": 36,
+      "rating": 4.7,
+      "numReviews": 113,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_28",
+      "name": "Men Hoodie 11",
+      "description": "Men hoodie crafted for everyday comfort and modern style.",
+      "price": 5199,
+      "discountPrice": 4679,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-2.avif"
+      ],
+      "sizes": [
+        "M",
+        "XL",
+        "S",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "stock": 88,
+      "rating": 4.5,
+      "numReviews": 142,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_29",
+      "name": "Men Crew Sweatshirt 12",
+      "description": "Men crew sweatshirt crafted for everyday comfort and modern style.",
+      "price": 4099,
+      "discountPrice": 3484,
+      "category": "cat_men",
+      "brand": "Civic Co",
+      "images": [
+        "/images/collections/men/men-3.avif"
+      ],
+      "sizes": [
+        "L",
+        "M",
+        "XXL",
+        "S"
+      ],
+      "colors": [
+        "Grey",
+        "White",
+        "Maroon"
+      ],
+      "stock": 96,
+      "rating": 4.4,
+      "numReviews": 32,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_30",
+      "name": "Men Zip Jacket 13",
+      "description": "Men zip jacket crafted for everyday comfort and modern style.",
+      "price": 4699,
+      "discountPrice": 3759,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-4.avif"
+      ],
+      "sizes": [
+        "XXL",
+        "S",
+        "XL",
+        "M"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Beige"
+      ],
+      "stock": 112,
+      "rating": 4.3,
+      "numReviews": 33,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_31",
+      "name": "Men Denim Jacket 14",
+      "description": "Men denim jacket crafted for everyday comfort and modern style.",
+      "price": 6099,
+      "discountPrice": 5489,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-5.avif"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Maroon",
+        "Olive",
+        "Grey"
+      ],
+      "stock": 52,
+      "rating": 4.9,
+      "numReviews": 141,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_32",
+      "name": "Men Bomber Jacket 15",
+      "description": "Men bomber jacket crafted for everyday comfort and modern style.",
+      "price": 2199,
+      "discountPrice": 1869,
+      "category": "cat_men",
+      "brand": "Northline",
+      "images": [
+        "/images/collections/men/men-6.jpg"
+      ],
+      "sizes": [
+        "M",
+        "XXL",
+        "S",
+        "XL"
+      ],
+      "colors": [
+        "Grey",
+        "Olive",
+        "Black"
+      ],
+      "stock": 115,
+      "rating": 4.6,
+      "numReviews": 107,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_33",
+      "name": "Men Field Jacket 16",
+      "description": "Men field jacket crafted for everyday comfort and modern style.",
+      "price": 999,
+      "discountPrice": 849,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-7.jpg"
+      ],
+      "sizes": [
+        "L",
+        "S",
+        "XXL",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Maroon"
+      ],
+      "stock": 38,
+      "rating": 4.4,
+      "numReviews": 6,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_34",
+      "name": "Men Puffer Vest 17",
+      "description": "Men puffer vest crafted for everyday comfort and modern style.",
+      "price": 2599,
+      "discountPrice": 1949,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-1.avif"
+      ],
+      "sizes": [
+        "M",
+        "S",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive",
+        "Maroon"
+      ],
+      "stock": 141,
+      "rating": 4,
+      "numReviews": 38,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_35",
+      "name": "Men Blazer 18",
+      "description": "Men blazer crafted for everyday comfort and modern style.",
+      "price": 3099,
+      "discountPrice": 2324,
+      "category": "cat_men",
+      "brand": "Elite Fashion",
+      "images": [
+        "/images/collections/men/men-2.avif"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "XXL",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Maroon",
+        "Navy"
+      ],
+      "stock": 45,
+      "rating": 4.3,
+      "numReviews": 18,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_36",
+      "name": "Men Knit Sweater 19",
+      "description": "Men knit sweater crafted for everyday comfort and modern style.",
+      "price": 4299,
+      "discountPrice": 3224,
+      "category": "cat_men",
+      "brand": "Northline",
+      "images": [
+        "/images/collections/men/men-3.avif"
+      ],
+      "sizes": [
+        "XXL",
+        "S",
+        "XL",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Olive"
+      ],
+      "stock": 91,
+      "rating": 4,
+      "numReviews": 51,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_37",
+      "name": "Men Cardigan 20",
+      "description": "Men cardigan crafted for everyday comfort and modern style.",
+      "price": 1399,
+      "discountPrice": 1189,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-4.avif"
+      ],
+      "sizes": [
+        "M",
+        "XL",
+        "S",
+        "XXL"
+      ],
+      "colors": [
+        "Beige",
+        "Olive",
+        "Black"
+      ],
+      "stock": 143,
+      "rating": 4,
+      "numReviews": 129,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_38",
+      "name": "Men Shorts 21",
+      "description": "Men shorts crafted for everyday comfort and modern style.",
+      "price": 2499,
+      "discountPrice": 1874,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-5.avif"
+      ],
+      "sizes": [
+        "S",
+        "XXL",
+        "L",
+        "M"
+      ],
+      "colors": [
+        "White",
+        "Navy",
+        "Beige"
+      ],
+      "stock": 144,
+      "rating": 4.1,
+      "numReviews": 147,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_39",
+      "name": "Men Track Pants 22",
+      "description": "Men track pants crafted for everyday comfort and modern style.",
+      "price": 1199,
+      "discountPrice": 1079,
+      "category": "cat_men",
+      "brand": "Urban Thread",
+      "images": [
+        "/images/collections/men/men-6.jpg"
+      ],
+      "sizes": [
+        "M",
+        "S",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Grey",
+        "Beige"
+      ],
+      "stock": 155,
+      "rating": 4.4,
+      "numReviews": 133,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_40",
+      "name": "Men Graphic Tee 23",
+      "description": "Men graphic tee crafted for everyday comfort and modern style.",
+      "price": 5199,
+      "discountPrice": 4419,
+      "category": "cat_men",
+      "brand": "Civic Co",
+      "images": [
+        "/images/collections/men/men-7.jpg"
+      ],
+      "sizes": [
+        "S",
+        "XL",
+        "L",
+        "M"
+      ],
+      "colors": [
+        "Grey",
+        "Black",
+        "Beige"
+      ],
+      "stock": 83,
+      "rating": 4.2,
+      "numReviews": 150,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_41",
+      "name": "Men Formal Shirt 24",
+      "description": "Men formal shirt crafted for everyday comfort and modern style.",
+      "price": 2499,
+      "discountPrice": 2124,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-1.avif"
+      ],
+      "sizes": [
+        "XL",
+        "L",
+        "S",
+        "XXL"
+      ],
+      "colors": [
+        "Olive",
+        "White",
+        "Navy"
+      ],
+      "stock": 81,
+      "rating": 4.5,
+      "numReviews": 85,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_42",
+      "name": "Men Overshirt 25",
+      "description": "Men overshirt crafted for everyday comfort and modern style.",
+      "price": 3799,
+      "discountPrice": 3419,
+      "category": "cat_men",
+      "brand": "Heritage Co",
+      "images": [
+        "/images/collections/men/men-2.avif"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XXL",
+        "S"
+      ],
+      "colors": [
+        "White",
+        "Navy",
+        "Black"
+      ],
+      "stock": 149,
+      "rating": 3.9,
+      "numReviews": 59,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_43",
+      "name": "Women Summer Dress 01",
+      "description": "Women summer dress crafted for everyday comfort and modern style.",
+      "price": 6799,
+      "discountPrice": 5439,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-4.jpg"
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Olive",
+        "Ivory",
+        "Navy"
+      ],
+      "stock": 155,
+      "rating": 4.5,
+      "numReviews": 172,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_44",
+      "name": "Women Wrap Dress 02",
+      "description": "Women wrap dress crafted for everyday comfort and modern style.",
+      "price": 2499,
+      "discountPrice": 2124,
+      "category": "cat_women",
+      "brand": "Aura Line",
+      "images": [
+        "/images/collections/women/f-5.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "L",
+        "S",
+        "XS"
+      ],
+      "colors": [
+        "White",
+        "Olive",
+        "Navy"
+      ],
+      "stock": 73,
+      "rating": 4.1,
+      "numReviews": 159,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_45",
+      "name": "Women A-Line Dress 03",
+      "description": "Women a-line dress crafted for everyday comfort and modern style.",
+      "price": 2299,
+      "discountPrice": 1724,
+      "category": "cat_women",
+      "brand": "Aura Line",
+      "images": [
+        "/images/collections/women/f-6.jpg"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "Wine",
+        "White",
+        "Navy"
+      ],
+      "stock": 20,
+      "rating": 4.7,
+      "numReviews": 16,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_46",
+      "name": "Women Midi Skirt 04",
+      "description": "Women midi skirt crafted for everyday comfort and modern style.",
+      "price": 1299,
+      "discountPrice": 1169,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-7.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "S",
+        "L",
+        "XS"
+      ],
+      "colors": [
+        "Wine",
+        "Navy",
+        "Ivory"
+      ],
+      "stock": 159,
+      "rating": 3.9,
+      "numReviews": 43,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_47",
+      "name": "Women Pleated Skirt 05",
+      "description": "Women pleated skirt crafted for everyday comfort and modern style.",
+      "price": 1699,
+      "discountPrice": 1359,
+      "category": "cat_women",
+      "brand": "Luna Studio",
+      "images": [
+        "/images/collections/women/f-8.jpg"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XS"
+      ],
+      "colors": [
+        "Olive",
+        "White",
+        "Black"
+      ],
+      "stock": 111,
+      "rating": 4.2,
+      "numReviews": 15,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_48",
+      "name": "Women Blouse 06",
+      "description": "Women blouse crafted for everyday comfort and modern style.",
+      "price": 4199,
+      "discountPrice": 3569,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/f-9.jpg"
+      ],
+      "sizes": [
+        "L",
+        "S",
+        "XL",
+        "XS"
+      ],
+      "colors": [
+        "White",
+        "Olive",
+        "Navy"
+      ],
+      "stock": 125,
+      "rating": 4.9,
+      "numReviews": 50,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_49",
+      "name": "Women Silk Top 07",
+      "description": "Women silk top crafted for everyday comfort and modern style.",
+      "price": 2499,
+      "discountPrice": 1874,
+      "category": "cat_women",
+      "brand": "Luna Studio",
+      "images": [
+        "/images/collections/women/fc-1.jpg"
+      ],
+      "sizes": [
+        "M",
+        "S",
+        "XS",
+        "XL"
+      ],
+      "colors": [
+        "Wine",
+        "Blush",
+        "Navy"
+      ],
+      "stock": 76,
+      "rating": 4.8,
+      "numReviews": 125,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_50",
+      "name": "Women Knit Top 08",
+      "description": "Women knit top crafted for everyday comfort and modern style.",
+      "price": 3599,
+      "discountPrice": 2699,
+      "category": "cat_women",
+      "brand": "Aura Line",
+      "images": [
+        "/images/collections/women/fc-2.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "M",
+        "XS",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "Ivory",
+        "Blush"
+      ],
+      "stock": 91,
+      "rating": 4.2,
+      "numReviews": 22,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_51",
+      "name": "Women Crop Top 09",
+      "description": "Women crop top crafted for everyday comfort and modern style.",
+      "price": 4499,
+      "discountPrice": 3824,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/fc-3.jpg"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XS"
+      ],
+      "colors": [
+        "Ivory",
+        "Blush",
+        "Navy"
+      ],
+      "stock": 29,
+      "rating": 4.4,
+      "numReviews": 72,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_52",
+      "name": "Women Cardigan 10",
+      "description": "Women cardigan crafted for everyday comfort and modern style.",
+      "price": 6099,
+      "discountPrice": 5184,
+      "category": "cat_women",
+      "brand": "Sage & Co",
+      "images": [
+        "/images/collections/women/product-01.jpg"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XS",
+        "S"
+      ],
+      "colors": [
+        "Wine",
+        "Ivory",
+        "White"
+      ],
+      "stock": 20,
+      "rating": 4.1,
+      "numReviews": 116,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_53",
+      "name": "Women Blazer 11",
+      "description": "Women blazer crafted for everyday comfort and modern style.",
+      "price": 5199,
+      "discountPrice": 4679,
+      "category": "cat_women",
+      "brand": "Aura Line",
+      "images": [
+        "/images/collections/women/product-02.jpg"
+      ],
+      "sizes": [
+        "L",
+        "M",
+        "XL",
+        "XS"
+      ],
+      "colors": [
+        "Olive",
+        "Blush",
+        "Navy"
+      ],
+      "stock": 149,
+      "rating": 4.6,
+      "numReviews": 81,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_54",
+      "name": "Women Trench Coat 12",
+      "description": "Women trench coat crafted for everyday comfort and modern style.",
+      "price": 3599,
+      "discountPrice": 2699,
+      "category": "cat_women",
+      "brand": "Sage & Co",
+      "images": [
+        "/images/collections/women/product-04.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "XS",
+        "S",
+        "M"
+      ],
+      "colors": [
+        "Ivory",
+        "Navy",
+        "Blush"
+      ],
+      "stock": 64,
+      "rating": 4.5,
+      "numReviews": 102,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_55",
+      "name": "Women Denim Jacket 13",
+      "description": "Women denim jacket crafted for everyday comfort and modern style.",
+      "price": 3799,
+      "discountPrice": 2849,
+      "category": "cat_women",
+      "brand": "Velvet Lane",
+      "images": [
+        "/images/collections/women/product-05.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "L",
+        "M",
+        "XS"
+      ],
+      "colors": [
+        "Blush",
+        "Wine",
+        "White"
+      ],
+      "stock": 102,
+      "rating": 4.7,
+      "numReviews": 160,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_56",
+      "name": "Women Bomber Jacket 14",
+      "description": "Women bomber jacket crafted for everyday comfort and modern style.",
+      "price": 2199,
+      "discountPrice": 1759,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/product-07.jpg"
+      ],
+      "sizes": [
+        "S",
+        "XL",
+        "XS",
+        "M"
+      ],
+      "colors": [
+        "Wine",
+        "White",
+        "Navy"
+      ],
+      "stock": 105,
+      "rating": 4.4,
+      "numReviews": 167,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_57",
+      "name": "Women Hoodie 15",
+      "description": "Women hoodie crafted for everyday comfort and modern style.",
+      "price": 1699,
+      "discountPrice": 1444,
+      "category": "cat_women",
+      "brand": "Velvet Lane",
+      "images": [
+        "/images/collections/women/product-08.jpg"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "XL",
+        "M"
+      ],
+      "colors": [
+        "Blush",
+        "Olive",
+        "Ivory"
+      ],
+      "stock": 38,
+      "rating": 4.9,
+      "numReviews": 161,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_58",
+      "name": "Women High-Waist Jeans 16",
+      "description": "Women high-waist jeans crafted for everyday comfort and modern style.",
+      "price": 4299,
+      "discountPrice": 3654,
+      "category": "cat_women",
+      "brand": "Velvet Lane",
+      "images": [
+        "/images/collections/women/product-10.jpg"
+      ],
+      "sizes": [
+        "L",
+        "XS",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Wine",
+        "Ivory"
+      ],
+      "stock": 47,
+      "rating": 4.5,
+      "numReviews": 6,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_59",
+      "name": "Women Wide-Leg Pants 17",
+      "description": "Women wide-leg pants crafted for everyday comfort and modern style.",
+      "price": 2699,
+      "discountPrice": 2024,
+      "category": "cat_women",
+      "brand": "Sage & Co",
+      "images": [
+        "/images/collections/women/product-13.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "L",
+        "M",
+        "S"
+      ],
+      "colors": [
+        "Ivory",
+        "Navy",
+        "Blush"
+      ],
+      "stock": 155,
+      "rating": 3.9,
+      "numReviews": 123,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_60",
+      "name": "Women Tailored Trousers 18",
+      "description": "Women tailored trousers crafted for everyday comfort and modern style.",
+      "price": 3199,
+      "discountPrice": 2399,
+      "category": "cat_women",
+      "brand": "Sage & Co",
+      "images": [
+        "/images/collections/women/product-14.jpg"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XS",
+        "S"
+      ],
+      "colors": [
+        "Blush",
+        "Olive",
+        "White"
+      ],
+      "stock": 90,
+      "rating": 4.3,
+      "numReviews": 68,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_61",
+      "name": "Women Leggings 19",
+      "description": "Women leggings crafted for everyday comfort and modern style.",
+      "price": 4199,
+      "discountPrice": 3359,
+      "category": "cat_women",
+      "brand": "Luna Studio",
+      "images": [
+        "/images/collections/women/product-16.jpg"
+      ],
+      "sizes": [
+        "S",
+        "XL",
+        "XS",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Wine",
+        "Blush"
+      ],
+      "stock": 40,
+      "rating": 4.2,
+      "numReviews": 143,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_62",
+      "name": "Women Jumpsuit 20",
+      "description": "Women jumpsuit crafted for everyday comfort and modern style.",
+      "price": 6399,
+      "discountPrice": 5119,
+      "category": "cat_women",
+      "brand": "Luna Studio",
+      "images": [
+        "/images/collections/women/product-detail-03.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "XS",
+        "M",
+        "S"
+      ],
+      "colors": [
+        "Wine",
+        "Blush",
+        "Olive"
+      ],
+      "stock": 35,
+      "rating": 4.4,
+      "numReviews": 111,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_63",
+      "name": "Women Maxi Dress 21",
+      "description": "Women maxi dress crafted for everyday comfort and modern style.",
+      "price": 7299,
+      "discountPrice": 6569,
+      "category": "cat_women",
+      "brand": "Velvet Lane",
+      "images": [
+        "/images/collections/women/product-image.jpg"
+      ],
+      "sizes": [
+        "XL",
+        "S",
+        "L",
+        "XS"
+      ],
+      "colors": [
+        "Ivory",
+        "Olive",
+        "Wine"
+      ],
+      "stock": 119,
+      "rating": 4.8,
+      "numReviews": 81,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_64",
+      "name": "Women Evening Dress 22",
+      "description": "Women evening dress crafted for everyday comfort and modern style.",
+      "price": 4599,
+      "discountPrice": 3449,
+      "category": "cat_women",
+      "brand": "Velvet Lane",
+      "images": [
+        "/images/collections/women/product-image10.jpg"
+      ],
+      "sizes": [
+        "S",
+        "XS",
+        "XL",
+        "L"
+      ],
+      "colors": [
+        "Olive",
+        "White",
+        "Blush"
+      ],
+      "stock": 106,
+      "rating": 4.3,
+      "numReviews": 104,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_65",
+      "name": "Women Printed Kurta 23",
+      "description": "Women printed kurta crafted for everyday comfort and modern style.",
+      "price": 2199,
+      "discountPrice": 1649,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/product-image11.jpg"
+      ],
+      "sizes": [
+        "S",
+        "L",
+        "XL",
+        "M"
+      ],
+      "colors": [
+        "Navy",
+        "Blush",
+        "Wine"
+      ],
+      "stock": 66,
+      "rating": 3.9,
+      "numReviews": 123,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_66",
+      "name": "Women Tunic 24",
+      "description": "Women tunic crafted for everyday comfort and modern style.",
+      "price": 5999,
+      "discountPrice": 4799,
+      "category": "cat_women",
+      "brand": "Elite Women",
+      "images": [
+        "/images/collections/women/product-image12.jpg"
+      ],
+      "sizes": [
+        "XS",
+        "M",
+        "XL",
+        "L"
+      ],
+      "colors": [
+        "Blush",
+        "Black",
+        "Ivory"
+      ],
+      "stock": 84,
+      "rating": 4.6,
+      "numReviews": 112,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_67",
+      "name": "Women Sweater 25",
+      "description": "Women sweater crafted for everyday comfort and modern style.",
+      "price": 1699,
+      "discountPrice": 1529,
+      "category": "cat_women",
+      "brand": "Sage & Co",
+      "images": [
+        "/images/collections/women/product-image3.jpg"
+      ],
+      "sizes": [
+        "L",
+        "XS",
+        "M",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Wine",
+        "Olive"
+      ],
+      "stock": 25,
+      "rating": 4.8,
+      "numReviews": 56,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_68",
+      "name": "Kids Cartoon Tee 01",
+      "description": "Kids cartoon tee crafted for everyday comfort and modern style.",
+      "price": 1899,
+      "discountPrice": 1519,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/12.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "6-7Y",
+        "8-9Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Red",
+        "Pink"
+      ],
+      "stock": 49,
+      "rating": 4.6,
+      "numReviews": 47,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_69",
+      "name": "Kids Graphic Tee 02",
+      "description": "Kids graphic tee crafted for everyday comfort and modern style.",
+      "price": 2699,
+      "discountPrice": 2294,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/13.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "10-11Y",
+        "12-13Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Navy",
+        "Yellow",
+        "Pink"
+      ],
+      "stock": 82,
+      "rating": 3.9,
+      "numReviews": 165,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_70",
+      "name": "Kids Polo Tee 03",
+      "description": "Kids polo tee crafted for everyday comfort and modern style.",
+      "price": 2199,
+      "discountPrice": 1649,
+      "category": "cat_kids",
+      "brand": "Tiny Trail",
+      "images": [
+        "/images/collections/kids/14.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "8-9Y",
+        "6-7Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Red",
+        "Green",
+        "Navy"
+      ],
+      "stock": 149,
+      "rating": 4.5,
+      "numReviews": 22,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_71",
+      "name": "Kids Hoodie 04",
+      "description": "Kids hoodie crafted for everyday comfort and modern style.",
+      "price": 1899,
+      "discountPrice": 1614,
+      "category": "cat_kids",
+      "brand": "Playday",
+      "images": [
+        "/images/collections/kids/15.jpg"
+      ],
+      "sizes": [
+        "8-9Y",
+        "12-13Y",
+        "6-7Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Grey",
+        "Pink",
+        "Green"
+      ],
+      "stock": 89,
+      "rating": 4.3,
+      "numReviews": 138,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_72",
+      "name": "Kids Sweatshirt 05",
+      "description": "Kids sweatshirt crafted for everyday comfort and modern style.",
+      "price": 1199,
+      "discountPrice": 1079,
+      "category": "cat_kids",
+      "brand": "Happy Sprout",
+      "images": [
+        "/images/collections/kids/16.jpg"
+      ],
+      "sizes": [
+        "6-7Y",
+        "2-3Y",
+        "8-9Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Pink",
+        "Grey",
+        "Green"
+      ],
+      "stock": 82,
+      "rating": 4.1,
+      "numReviews": 120,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_73",
+      "name": "Kids Denim Jacket 06",
+      "description": "Kids denim jacket crafted for everyday comfort and modern style.",
+      "price": 999,
+      "discountPrice": 749,
+      "category": "cat_kids",
+      "brand": "Tiny Trail",
+      "images": [
+        "/images/collections/kids/17.jpg"
+      ],
+      "sizes": [
+        "10-11Y",
+        "2-3Y",
+        "4-5Y",
+        "12-13Y"
+      ],
+      "colors": [
+        "Pink",
+        "Navy",
+        "Yellow"
+      ],
+      "stock": 107,
+      "rating": 4,
+      "numReviews": 71,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_74",
+      "name": "Kids Quilted Jacket 07",
+      "description": "Kids quilted jacket crafted for everyday comfort and modern style.",
+      "price": 1199,
+      "discountPrice": 899,
+      "category": "cat_kids",
+      "brand": "Happy Sprout",
+      "images": [
+        "/images/collections/kids/18.jpg"
+      ],
+      "sizes": [
+        "6-7Y",
+        "4-5Y",
+        "8-9Y",
+        "12-13Y"
+      ],
+      "colors": [
+        "Green",
+        "Red",
+        "Navy"
+      ],
+      "stock": 141,
+      "rating": 4.3,
+      "numReviews": 66,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_75",
+      "name": "Kids Joggers 08",
+      "description": "Kids joggers crafted for everyday comfort and modern style.",
+      "price": 1199,
+      "discountPrice": 959,
+      "category": "cat_kids",
+      "brand": "Playday",
+      "images": [
+        "/images/collections/kids/19.jpg"
+      ],
+      "sizes": [
+        "12-13Y",
+        "10-11Y",
+        "6-7Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Pink",
+        "Yellow",
+        "Green"
+      ],
+      "stock": 141,
+      "rating": 4.5,
+      "numReviews": 99,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_76",
+      "name": "Kids Shorts 09",
+      "description": "Kids shorts crafted for everyday comfort and modern style.",
+      "price": 2699,
+      "discountPrice": 2024,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/2.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "10-11Y",
+        "4-5Y",
+        "12-13Y"
+      ],
+      "colors": [
+        "Navy",
+        "Blue",
+        "Yellow"
+      ],
+      "stock": 79,
+      "rating": 4.1,
+      "numReviews": 69,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_77",
+      "name": "Kids Track Pants 10",
+      "description": "Kids track pants crafted for everyday comfort and modern style.",
+      "price": 1099,
+      "discountPrice": 824,
+      "category": "cat_kids",
+      "brand": "Playday",
+      "images": [
+        "/images/collections/kids/20.jpg"
+      ],
+      "sizes": [
+        "6-7Y",
+        "4-5Y",
+        "12-13Y",
+        "2-3Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Red",
+        "Blue"
+      ],
+      "stock": 154,
+      "rating": 4.1,
+      "numReviews": 155,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_78",
+      "name": "Kids Printed Dress 11",
+      "description": "Kids printed dress crafted for everyday comfort and modern style.",
+      "price": 1399,
+      "discountPrice": 1259,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/21.jpg"
+      ],
+      "sizes": [
+        "12-13Y",
+        "4-5Y",
+        "8-9Y",
+        "2-3Y"
+      ],
+      "colors": [
+        "Red",
+        "Pink",
+        "Yellow"
+      ],
+      "stock": 90,
+      "rating": 4.6,
+      "numReviews": 37,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_79",
+      "name": "Kids Summer Dress 12",
+      "description": "Kids summer dress crafted for everyday comfort and modern style.",
+      "price": 499,
+      "discountPrice": 399,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/22.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "12-13Y",
+        "8-9Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Red",
+        "Yellow",
+        "Green"
+      ],
+      "stock": 107,
+      "rating": 4.3,
+      "numReviews": 117,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_80",
+      "name": "Kids Party Dress 13",
+      "description": "Kids party dress crafted for everyday comfort and modern style.",
+      "price": 699,
+      "discountPrice": 629,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/23.jpg"
+      ],
+      "sizes": [
+        "8-9Y",
+        "10-11Y",
+        "4-5Y",
+        "6-7Y"
+      ],
+      "colors": [
+        "Blue",
+        "Red",
+        "Pink"
+      ],
+      "stock": 97,
+      "rating": 4,
+      "numReviews": 149,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_81",
+      "name": "Kids Co-ord Set 14",
+      "description": "Kids co-ord set crafted for everyday comfort and modern style.",
+      "price": 1699,
+      "discountPrice": 1274,
+      "category": "cat_kids",
+      "brand": "Tiny Trail",
+      "images": [
+        "/images/collections/kids/24.jpg"
+      ],
+      "sizes": [
+        "10-11Y",
+        "2-3Y",
+        "4-5Y",
+        "6-7Y"
+      ],
+      "colors": [
+        "Pink",
+        "Grey",
+        "Red"
+      ],
+      "stock": 129,
+      "rating": 4.8,
+      "numReviews": 81,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_82",
+      "name": "Kids Dungarees 15",
+      "description": "Kids dungarees crafted for everyday comfort and modern style.",
+      "price": 1099,
+      "discountPrice": 879,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/25.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "8-9Y",
+        "10-11Y",
+        "6-7Y"
+      ],
+      "colors": [
+        "Pink",
+        "Red",
+        "Blue"
+      ],
+      "stock": 81,
+      "rating": 4.5,
+      "numReviews": 45,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_83",
+      "name": "Kids Pajama Set 16",
+      "description": "Kids pajama set crafted for everyday comfort and modern style.",
+      "price": 2399,
+      "discountPrice": 1799,
+      "category": "cat_kids",
+      "brand": "Tiny Trail",
+      "images": [
+        "/images/collections/kids/26.jpg"
+      ],
+      "sizes": [
+        "12-13Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Navy",
+        "Green",
+        "Red"
+      ],
+      "stock": 93,
+      "rating": 4.1,
+      "numReviews": 64,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_84",
+      "name": "Kids Kurta Set 17",
+      "description": "Kids kurta set crafted for everyday comfort and modern style.",
+      "price": 2299,
+      "discountPrice": 1954,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/27.jpg"
+      ],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red"
+      ],
+      "stock": 77,
+      "rating": 4.3,
+      "numReviews": 144,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_85",
+      "name": "Kids Sweater 18",
+      "description": "Kids sweater crafted for everyday comfort and modern style.",
+      "price": 2799,
+      "discountPrice": 2239,
+      "category": "cat_kids",
+      "brand": "Happy Sprout",
+      "images": [
+        "/images/collections/kids/28.jpg"
+      ],
+      "sizes": [
+        "8-9Y",
+        "12-13Y",
+        "2-3Y",
+        "6-7Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Pink",
+        "Navy"
+      ],
+      "stock": 97,
+      "rating": 4.3,
+      "numReviews": 124,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_86",
+      "name": "Kids Rain Jacket 19",
+      "description": "Kids rain jacket crafted for everyday comfort and modern style.",
+      "price": 599,
+      "discountPrice": 449,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/3.jpg"
+      ],
+      "sizes": [
+        "10-11Y",
+        "2-3Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Red",
+        "Blue",
+        "Pink"
+      ],
+      "stock": 84,
+      "rating": 4.6,
+      "numReviews": 159,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_87",
+      "name": "Kids Tunic 20",
+      "description": "Kids tunic crafted for everyday comfort and modern style.",
+      "price": 599,
+      "discountPrice": 509,
+      "category": "cat_kids",
+      "brand": "Tiny Trail",
+      "images": [
+        "/images/collections/kids/4.jpg"
+      ],
+      "sizes": [
+        "12-13Y",
+        "8-9Y",
+        "2-3Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Blue",
+        "Pink",
+        "Green"
+      ],
+      "stock": 133,
+      "rating": 4.3,
+      "numReviews": 171,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_88",
+      "name": "Kids Leggings 21",
+      "description": "Kids leggings crafted for everyday comfort and modern style.",
+      "price": 1599,
+      "discountPrice": 1199,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/5.jpg"
+      ],
+      "sizes": [
+        "6-7Y",
+        "8-9Y",
+        "2-3Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Green",
+        "Navy"
+      ],
+      "stock": 46,
+      "rating": 4.2,
+      "numReviews": 176,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_89",
+      "name": "Kids Skirt 22",
+      "description": "Kids skirt crafted for everyday comfort and modern style.",
+      "price": 699,
+      "discountPrice": 559,
+      "category": "cat_kids",
+      "brand": "Playday",
+      "images": [
+        "/images/collections/kids/6.jpg"
+      ],
+      "sizes": [
+        "8-9Y",
+        "12-13Y",
+        "2-3Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Grey",
+        "Red",
+        "Pink"
+      ],
+      "stock": 123,
+      "rating": 4.1,
+      "numReviews": 34,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_90",
+      "name": "Kids Shirt 23",
+      "description": "Kids shirt crafted for everyday comfort and modern style.",
+      "price": 2099,
+      "discountPrice": 1679,
+      "category": "cat_kids",
+      "brand": "Elite Kids",
+      "images": [
+        "/images/collections/kids/7.jpg"
+      ],
+      "sizes": [
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Blue",
+        "Yellow",
+        "Pink"
+      ],
+      "stock": 133,
+      "rating": 4.5,
+      "numReviews": 132,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_91",
+      "name": "Kids Casual Pants 24",
+      "description": "Kids casual pants crafted for everyday comfort and modern style.",
+      "price": 1999,
+      "discountPrice": 1799,
+      "category": "cat_kids",
+      "brand": "Little Star",
+      "images": [
+        "/images/collections/kids/8.jpg"
+      ],
+      "sizes": [
+        "10-11Y",
+        "8-9Y",
+        "2-3Y",
+        "12-13Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Pink",
+        "Red"
+      ],
+      "stock": 81,
+      "rating": 3.8,
+      "numReviews": 166,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_92",
+      "name": "Kids Romper 25",
+      "description": "Kids romper crafted for everyday comfort and modern style.",
+      "price": 799,
+      "discountPrice": 599,
+      "category": "cat_kids",
+      "brand": "Happy Sprout",
+      "images": [
+        "/images/collections/kids/9.jpg"
+      ],
+      "sizes": [
+        "12-13Y",
+        "6-7Y",
+        "8-9Y",
+        "4-5Y"
+      ],
+      "colors": [
+        "Navy",
+        "Yellow",
+        "Pink"
+      ],
+      "stock": 59,
+      "rating": 4.8,
+      "numReviews": 170,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_93",
+      "name": "Accessories Leather Wallet 01",
+      "description": "Accessories leather wallet crafted for everyday comfort and modern style.",
+      "price": 3399,
+      "discountPrice": 2889,
+      "category": "cat_accessories",
+      "brand": "Modern Craft",
+      "images": [
+        "/images/collections/accessories/10.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Olive",
+        "Brown"
+      ],
+      "stock": 118,
+      "rating": 4.3,
+      "numReviews": 42,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_94",
+      "name": "Accessories Slim Card Holder 02",
+      "description": "Accessories slim card holder crafted for everyday comfort and modern style.",
+      "price": 799,
+      "discountPrice": 639,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/11.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Olive"
+      ],
+      "stock": 107,
+      "rating": 4.6,
+      "numReviews": 111,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_95",
+      "name": "Accessories Classic Belt 03",
+      "description": "Accessories classic belt crafted for everyday comfort and modern style.",
+      "price": 4999,
+      "discountPrice": 3999,
+      "category": "cat_accessories",
+      "brand": "Modern Craft",
+      "images": [
+        "/images/collections/accessories/12.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Navy",
+        "Gold",
+        "Olive"
+      ],
+      "stock": 145,
+      "rating": 4.7,
+      "numReviews": 153,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_96",
+      "name": "Accessories Canvas Belt 04",
+      "description": "Accessories canvas belt crafted for everyday comfort and modern style.",
+      "price": 2599,
+      "discountPrice": 2079,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/13.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Brown",
+        "Silver"
+      ],
+      "stock": 116,
+      "rating": 4.4,
+      "numReviews": 144,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_97",
+      "name": "Accessories Silk Scarf 05",
+      "description": "Accessories silk scarf crafted for everyday comfort and modern style.",
+      "price": 3999,
+      "discountPrice": 2999,
+      "category": "cat_accessories",
+      "brand": "Urban Carry",
+      "images": [
+        "/images/collections/accessories/14.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Silver",
+        "Navy",
+        "Olive"
+      ],
+      "stock": 31,
+      "rating": 4.1,
+      "numReviews": 110,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_98",
+      "name": "Accessories Wool Scarf 06",
+      "description": "Accessories wool scarf crafted for everyday comfort and modern style.",
+      "price": 2799,
+      "discountPrice": 2379,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/15.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Tan",
+        "Black"
+      ],
+      "stock": 52,
+      "rating": 4.3,
+      "numReviews": 14,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_99",
+      "name": "Accessories Beanie 07",
+      "description": "Accessories beanie crafted for everyday comfort and modern style.",
+      "price": 3199,
+      "discountPrice": 2879,
+      "category": "cat_accessories",
+      "brand": "Modern Craft",
+      "images": [
+        "/images/collections/accessories/16.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Navy",
+        "Silver",
+        "Brown"
+      ],
+      "stock": 23,
+      "rating": 4.4,
+      "numReviews": 121,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_100",
+      "name": "Accessories Baseball Cap 08",
+      "description": "Accessories baseball cap crafted for everyday comfort and modern style.",
+      "price": 799,
+      "discountPrice": 599,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/17.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Silver",
+        "Navy",
+        "Black"
+      ],
+      "stock": 106,
+      "rating": 4.7,
+      "numReviews": 72,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_101",
+      "name": "Accessories Sunglasses 09",
+      "description": "Accessories sunglasses crafted for everyday comfort and modern style.",
+      "price": 2499,
+      "discountPrice": 1874,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/18.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Black",
+        "Gold",
+        "Olive"
+      ],
+      "stock": 144,
+      "rating": 4.8,
+      "numReviews": 165,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_102",
+      "name": "Accessories Aviator Sunglasses 10",
+      "description": "Accessories aviator sunglasses crafted for everyday comfort and modern style.",
+      "price": 1899,
+      "discountPrice": 1519,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/19.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Olive",
+        "Silver",
+        "Black"
+      ],
+      "stock": 131,
+      "rating": 4.9,
+      "numReviews": 28,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_103",
+      "name": "Accessories Tote Bag 11",
+      "description": "Accessories tote bag crafted for everyday comfort and modern style.",
+      "price": 3199,
+      "discountPrice": 2719,
+      "category": "cat_accessories",
+      "brand": "Urban Carry",
+      "images": [
+        "/images/collections/accessories/2.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Olive",
+        "Black",
+        "Tan"
+      ],
+      "stock": 31,
+      "rating": 4.6,
+      "numReviews": 12,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_104",
+      "name": "Accessories Crossbody Bag 12",
+      "description": "Accessories crossbody bag crafted for everyday comfort and modern style.",
+      "price": 2599,
+      "discountPrice": 2079,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/20.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Silver",
+        "Brown"
+      ],
+      "stock": 155,
+      "rating": 4.3,
+      "numReviews": 67,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_105",
+      "name": "Accessories Backpack 13",
+      "description": "Accessories backpack crafted for everyday comfort and modern style.",
+      "price": 1399,
+      "discountPrice": 1189,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/21.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Brown",
+        "Silver"
+      ],
+      "stock": 81,
+      "rating": 3.9,
+      "numReviews": 102,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_106",
+      "name": "Accessories Mini Backpack 14",
+      "description": "Accessories mini backpack crafted for everyday comfort and modern style.",
+      "price": 3299,
+      "discountPrice": 2639,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/3.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Silver",
+        "Gold"
+      ],
+      "stock": 22,
+      "rating": 4.3,
+      "numReviews": 175,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_107",
+      "name": "Accessories Weekend Duffel 15",
+      "description": "Accessories weekend duffel crafted for everyday comfort and modern style.",
+      "price": 1399,
+      "discountPrice": 1259,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/4.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Silver",
+        "Tan",
+        "Navy"
+      ],
+      "stock": 96,
+      "rating": 4.3,
+      "numReviews": 93,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_108",
+      "name": "Accessories Watch 16",
+      "description": "Accessories watch crafted for everyday comfort and modern style.",
+      "price": 2299,
+      "discountPrice": 1954,
+      "category": "cat_accessories",
+      "brand": "Modern Craft",
+      "images": [
+        "/images/collections/accessories/5.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Navy",
+        "Gold",
+        "Tan"
+      ],
+      "stock": 47,
+      "rating": 4.9,
+      "numReviews": 128,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_109",
+      "name": "Accessories Bracelet 17",
+      "description": "Accessories bracelet crafted for everyday comfort and modern style.",
+      "price": 3999,
+      "discountPrice": 3199,
+      "category": "cat_accessories",
+      "brand": "Cobalt",
+      "images": [
+        "/images/collections/accessories/6.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "stock": 25,
+      "rating": 4.9,
+      "numReviews": 80,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_110",
+      "name": "Accessories Pendant Necklace 18",
+      "description": "Accessories pendant necklace crafted for everyday comfort and modern style.",
+      "price": 4699,
+      "discountPrice": 4229,
+      "category": "cat_accessories",
+      "brand": "Modern Craft",
+      "images": [
+        "/images/collections/accessories/7.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Tan",
+        "Brown"
+      ],
+      "stock": 93,
+      "rating": 4.8,
+      "numReviews": 132,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_111",
+      "name": "Accessories Stud Earrings 19",
+      "description": "Accessories stud earrings crafted for everyday comfort and modern style.",
+      "price": 4399,
+      "discountPrice": 3739,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/8.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Silver",
+        "Olive",
+        "Black"
+      ],
+      "stock": 55,
+      "rating": 4.5,
+      "numReviews": 178,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_112",
+      "name": "Accessories Hoop Earrings 20",
+      "description": "Accessories hoop earrings crafted for everyday comfort and modern style.",
+      "price": 2299,
+      "discountPrice": 1724,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/9.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Olive",
+        "Navy"
+      ],
+      "stock": 53,
+      "rating": 3.8,
+      "numReviews": 98,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_113",
+      "name": "Accessories Hair Clip Set 21",
+      "description": "Accessories hair clip set crafted for everyday comfort and modern style.",
+      "price": 1499,
+      "discountPrice": 1274,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/1.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Gold",
+        "Tan",
+        "Brown"
+      ],
+      "stock": 113,
+      "rating": 3.9,
+      "numReviews": 143,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_114",
+      "name": "Accessories Travel Pouch 22",
+      "description": "Accessories travel pouch crafted for everyday comfort and modern style.",
+      "price": 1999,
+      "discountPrice": 1499,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/10.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Navy",
+        "Black",
+        "Brown"
+      ],
+      "stock": 106,
+      "rating": 4.9,
+      "numReviews": 80,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_115",
+      "name": "Accessories Keychain 23",
+      "description": "Accessories keychain crafted for everyday comfort and modern style.",
+      "price": 1799,
+      "discountPrice": 1349,
+      "category": "cat_accessories",
+      "brand": "Elite Accessories",
+      "images": [
+        "/images/collections/accessories/11.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Olive",
+        "Navy",
+        "Black"
+      ],
+      "stock": 113,
+      "rating": 4.9,
+      "numReviews": 147,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_116",
+      "name": "Accessories Leather Gloves 24",
+      "description": "Accessories leather gloves crafted for everyday comfort and modern style.",
+      "price": 1999,
+      "discountPrice": 1799,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/12.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Navy",
+        "Silver",
+        "Tan"
+      ],
+      "stock": 87,
+      "rating": 4.3,
+      "numReviews": 177,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_117",
+      "name": "Accessories Umbrella 25",
+      "description": "Accessories umbrella crafted for everyday comfort and modern style.",
+      "price": 999,
+      "discountPrice": 849,
+      "category": "cat_accessories",
+      "brand": "Marble & Co",
+      "images": [
+        "/images/collections/accessories/13.jpg"
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Brown",
+        "Silver",
+        "Black"
+      ],
+      "stock": 103,
+      "rating": 4.3,
+      "numReviews": 163,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_118",
+      "name": "Shoes Premium Sneakers 01",
+      "description": "Shoes premium sneakers crafted for everyday comfort and modern style.",
+      "price": 7399,
+      "discountPrice": 5919,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/13.jpg"
+      ],
+      "sizes": [
+        "6",
+        "12",
+        "7",
+        "10"
+      ],
+      "colors": [
+        "Black",
+        "Grey",
+        "Brown"
+      ],
+      "stock": 55,
+      "rating": 4.5,
+      "numReviews": 34,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_119",
+      "name": "Shoes Runner Sneakers 02",
+      "description": "Shoes runner sneakers crafted for everyday comfort and modern style.",
+      "price": 6399,
+      "discountPrice": 4799,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/14.jpg"
+      ],
+      "sizes": [
+        "11",
+        "6",
+        "9",
+        "10"
+      ],
+      "colors": [
+        "Navy",
+        "White",
+        "Brown"
+      ],
+      "stock": 127,
+      "rating": 4.2,
+      "numReviews": 143,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_120",
+      "name": "Shoes High-Top Sneakers 03",
+      "description": "Shoes high-top sneakers crafted for everyday comfort and modern style.",
+      "price": 4999,
+      "discountPrice": 4499,
+      "category": "cat_shoes",
+      "brand": "Urban Sole",
+      "images": [
+        "/images/collections/shoes/15.jpg"
+      ],
+      "sizes": [
+        "11",
+        "8",
+        "10",
+        "12"
+      ],
+      "colors": [
+        "White",
+        "Grey",
+        "Black"
+      ],
+      "stock": 133,
+      "rating": 4.6,
+      "numReviews": 60,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_121",
+      "name": "Shoes Slip-On Sneakers 04",
+      "description": "Shoes slip-on sneakers crafted for everyday comfort and modern style.",
+      "price": 2199,
+      "discountPrice": 1649,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/16.jpg"
+      ],
+      "sizes": [
+        "6",
+        "8",
+        "7",
+        "10"
+      ],
+      "colors": [
+        "Navy",
+        "White",
+        "Black"
+      ],
+      "stock": 136,
+      "rating": 4.1,
+      "numReviews": 36,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_122",
+      "name": "Shoes Canvas Sneakers 05",
+      "description": "Shoes canvas sneakers crafted for everyday comfort and modern style.",
+      "price": 8699,
+      "discountPrice": 7394,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/17.jpg"
+      ],
+      "sizes": [
+        "12",
+        "7",
+        "10",
+        "6"
+      ],
+      "colors": [
+        "White",
+        "Navy",
+        "Grey"
+      ],
+      "stock": 73,
+      "rating": 3.9,
+      "numReviews": 146,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_123",
+      "name": "Shoes Formal Oxfords 06",
+      "description": "Shoes formal oxfords crafted for everyday comfort and modern style.",
+      "price": 4999,
+      "discountPrice": 4249,
+      "category": "cat_shoes",
+      "brand": "Stride Co",
+      "images": [
+        "/images/collections/shoes/18.jpg"
+      ],
+      "sizes": [
+        "6",
+        "8",
+        "7",
+        "11"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "White"
+      ],
+      "stock": 84,
+      "rating": 4.9,
+      "numReviews": 143,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_124",
+      "name": "Shoes Derby Shoes 07",
+      "description": "Shoes derby shoes crafted for everyday comfort and modern style.",
+      "price": 1699,
+      "discountPrice": 1444,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/19.jpg"
+      ],
+      "sizes": [
+        "9",
+        "8",
+        "10",
+        "6"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Brown"
+      ],
+      "stock": 127,
+      "rating": 4.1,
+      "numReviews": 37,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_125",
+      "name": "Shoes Loafers 08",
+      "description": "Shoes loafers crafted for everyday comfort and modern style.",
+      "price": 7199,
+      "discountPrice": 6119,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/2.jpg"
+      ],
+      "sizes": [
+        "9",
+        "12",
+        "11",
+        "6"
+      ],
+      "colors": [
+        "Brown",
+        "Black",
+        "Tan"
+      ],
+      "stock": 153,
+      "rating": 4.8,
+      "numReviews": 16,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_126",
+      "name": "Shoes Brogues 09",
+      "description": "Shoes brogues crafted for everyday comfort and modern style.",
+      "price": 7699,
+      "discountPrice": 5774,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/20.jpg"
+      ],
+      "sizes": [
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Navy"
+      ],
+      "stock": 102,
+      "rating": 3.9,
+      "numReviews": 25,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_127",
+      "name": "Shoes Chelsea Boots 10",
+      "description": "Shoes chelsea boots crafted for everyday comfort and modern style.",
+      "price": 6299,
+      "discountPrice": 5039,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/21.jpg"
+      ],
+      "sizes": [
+        "9",
+        "12",
+        "7",
+        "11"
+      ],
+      "colors": [
+        "Navy",
+        "Black",
+        "White"
+      ],
+      "stock": 130,
+      "rating": 4.3,
+      "numReviews": 159,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_128",
+      "name": "Shoes Ankle Boots 11",
+      "description": "Shoes ankle boots crafted for everyday comfort and modern style.",
+      "price": 5799,
+      "discountPrice": 4349,
+      "category": "cat_shoes",
+      "brand": "Urban Sole",
+      "images": [
+        "/images/collections/shoes/22.jpg"
+      ],
+      "sizes": [
+        "7",
+        "11",
+        "9",
+        "6"
+      ],
+      "colors": [
+        "Grey",
+        "Navy",
+        "Tan"
+      ],
+      "stock": 100,
+      "rating": 4.2,
+      "numReviews": 29,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_129",
+      "name": "Shoes Chukka Boots 12",
+      "description": "Shoes chukka boots crafted for everyday comfort and modern style.",
+      "price": 2599,
+      "discountPrice": 2339,
+      "category": "cat_shoes",
+      "brand": "Stride Co",
+      "images": [
+        "/images/collections/shoes/23.jpg"
+      ],
+      "sizes": [
+        "11",
+        "6",
+        "9",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Grey"
+      ],
+      "stock": 115,
+      "rating": 3.9,
+      "numReviews": 29,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_130",
+      "name": "Shoes Sport Trainers 13",
+      "description": "Shoes sport trainers crafted for everyday comfort and modern style.",
+      "price": 6899,
+      "discountPrice": 6209,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/24.jpg"
+      ],
+      "sizes": [
+        "7",
+        "11",
+        "9",
+        "12"
+      ],
+      "colors": [
+        "Black",
+        "Tan",
+        "White"
+      ],
+      "stock": 99,
+      "rating": 4.9,
+      "numReviews": 158,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_131",
+      "name": "Shoes Walking Shoes 14",
+      "description": "Shoes walking shoes crafted for everyday comfort and modern style.",
+      "price": 2799,
+      "discountPrice": 2239,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/25"
+      ],
+      "sizes": [
+        "12",
+        "10",
+        "11",
+        "6"
+      ],
+      "colors": [
+        "Tan",
+        "White",
+        "Brown"
+      ],
+      "stock": 49,
+      "rating": 4.7,
+      "numReviews": 99,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_132",
+      "name": "Shoes Court Shoes 15",
+      "description": "Shoes court shoes crafted for everyday comfort and modern style.",
+      "price": 4899,
+      "discountPrice": 4409,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/3.jpg"
+      ],
+      "sizes": [
+        "10",
+        "11",
+        "9",
+        "6"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Tan"
+      ],
+      "stock": 106,
+      "rating": 4,
+      "numReviews": 84,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_133",
+      "name": "Shoes Sandals 16",
+      "description": "Shoes sandals crafted for everyday comfort and modern style.",
+      "price": 3299,
+      "discountPrice": 2969,
+      "category": "cat_shoes",
+      "brand": "Urban Sole",
+      "images": [
+        "/images/collections/shoes/4.jpg"
+      ],
+      "sizes": [
+        "7",
+        "8",
+        "11",
+        "10"
+      ],
+      "colors": [
+        "Brown",
+        "Navy",
+        "Grey"
+      ],
+      "stock": 75,
+      "rating": 3.9,
+      "numReviews": 140,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_134",
+      "name": "Shoes Slides 17",
+      "description": "Shoes slides crafted for everyday comfort and modern style.",
+      "price": 8699,
+      "discountPrice": 7829,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/5.jpg"
+      ],
+      "sizes": [
+        "9",
+        "11",
+        "12",
+        "10"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Grey"
+      ],
+      "stock": 60,
+      "rating": 4.8,
+      "numReviews": 44,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_135",
+      "name": "Shoes Flip Flops 18",
+      "description": "Shoes flip flops crafted for everyday comfort and modern style.",
+      "price": 7099,
+      "discountPrice": 5324,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/6.jpg"
+      ],
+      "sizes": [
+        "11",
+        "12",
+        "10",
+        "9"
+      ],
+      "colors": [
+        "Brown",
+        "Black",
+        "Grey"
+      ],
+      "stock": 49,
+      "rating": 4.1,
+      "numReviews": 136,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_136",
+      "name": "Shoes Heeled Sandals 19",
+      "description": "Shoes heeled sandals crafted for everyday comfort and modern style.",
+      "price": 8199,
+      "discountPrice": 6559,
+      "category": "cat_shoes",
+      "brand": "Elite Footwear",
+      "images": [
+        "/images/collections/shoes/7.jpg"
+      ],
+      "sizes": [
+        "12",
+        "7",
+        "8",
+        "10"
+      ],
+      "colors": [
+        "White",
+        "Grey",
+        "Navy"
+      ],
+      "stock": 34,
+      "rating": 3.8,
+      "numReviews": 106,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_137",
+      "name": "Shoes Block Heels 20",
+      "description": "Shoes block heels crafted for everyday comfort and modern style.",
+      "price": 5599,
+      "discountPrice": 5039,
+      "category": "cat_shoes",
+      "brand": "Stride Co",
+      "images": [
+        "/images/collections/shoes/8.jpg"
+      ],
+      "sizes": [
+        "10",
+        "12",
+        "8",
+        "6"
+      ],
+      "colors": [
+        "Brown",
+        "Tan",
+        "White"
+      ],
+      "stock": 64,
+      "rating": 3.8,
+      "numReviews": 115,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_138",
+      "name": "Shoes Stilettos 21",
+      "description": "Shoes stilettos crafted for everyday comfort and modern style.",
+      "price": 6499,
+      "discountPrice": 5849,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/9.jpg"
+      ],
+      "sizes": [
+        "11",
+        "12",
+        "9",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Brown",
+        "Navy"
+      ],
+      "stock": 39,
+      "rating": 4.3,
+      "numReviews": 122,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_139",
+      "name": "Shoes Ballet Flats 22",
+      "description": "Shoes ballet flats crafted for everyday comfort and modern style.",
+      "price": 2899,
+      "discountPrice": 2174,
+      "category": "cat_shoes",
+      "brand": "Crestline",
+      "images": [
+        "/images/collections/shoes/1.jpg"
+      ],
+      "sizes": [
+        "9",
+        "6",
+        "7",
+        "12"
+      ],
+      "colors": [
+        "Brown",
+        "Grey",
+        "Black"
+      ],
+      "stock": 63,
+      "rating": 3.8,
+      "numReviews": 88,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_140",
+      "name": "Shoes Mary Janes 23",
+      "description": "Shoes mary janes crafted for everyday comfort and modern style.",
+      "price": 8999,
+      "discountPrice": 6749,
+      "category": "cat_shoes",
+      "brand": "Northlane",
+      "images": [
+        "/images/collections/shoes/10.jpg"
+      ],
+      "sizes": [
+        "6",
+        "10",
+        "12",
+        "7"
+      ],
+      "colors": [
+        "White",
+        "Grey",
+        "Navy"
+      ],
+      "stock": 99,
+      "rating": 4.4,
+      "numReviews": 106,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_141",
+      "name": "Shoes Mules 24",
+      "description": "Shoes mules crafted for everyday comfort and modern style.",
+      "price": 5899,
+      "discountPrice": 4719,
+      "category": "cat_shoes",
+      "brand": "Stride Co",
+      "images": [
+        "/images/collections/shoes/11.jpg"
+      ],
+      "sizes": [
+        "7",
+        "12",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Grey"
+      ],
+      "stock": 57,
+      "rating": 4.6,
+      "numReviews": 170,
+      "isFeatured": true,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    },
+    {
+      "_id": "prod_142",
+      "name": "Shoes Wedge Heels 25",
+      "description": "Shoes wedge heels crafted for everyday comfort and modern style.",
+      "price": 2399,
+      "discountPrice": 2039,
+      "category": "cat_shoes",
+      "brand": "Urban Sole",
+      "images": [
+        "/images/collections/shoes/12.jpg"
+      ],
+      "sizes": [
+        "11",
+        "10",
+        "12",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Navy",
+        "Brown"
+      ],
+      "stock": 146,
+      "rating": 4.8,
+      "numReviews": 165,
+      "isFeatured": false,
+      "isActive": true,
+      "createdAt": "2026-03-13T16:32:43.204Z",
+      "updatedAt": "2026-03-13T16:32:43.204Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat_men",
+      "name": "Men",
+      "description": "Men's Fashion Collection",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "cat_women",
+      "name": "Women",
+      "description": "Women's Fashion Collection",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "cat_kids",
+      "name": "Kids",
+      "description": "Kids Fashion Collection",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "cat_accessories",
+      "name": "Accessories",
+      "description": "Fashion Accessories",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "cat_shoes",
+      "name": "Shoes",
+      "description": "Premium Footwear",
+      "isActive": true,
+      "createdAt": "2026-03-13T05:44:59.479Z",
+      "updatedAt": "2026-03-13T05:44:59.479Z"
+    },
+    {
+      "_id": "1781709437995",
+      "name": "Nishit Patel",
+      "description": "hmnnn",
+      "image": "",
+      "isActive": true,
+      "parentCategory": "cat_accessories",
+      "slug": "nishit-patel",
+      "createdAt": "2026-06-17T15:17:17.995Z",
+      "updatedAt": "2026-06-17T15:17:17.995Z"
+    }
+  ],
+  "orders": [
+    {
+      "_id": "1773381061058",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_1",
+          "name": "Premium Cotton T-Shirt",
+          "quantity": 1,
+          "size": "S",
+          "color": "Black",
+          "price": 999,
+          "image": "https://images.pexels.com/photos/1232594/pexels-photo-1232594.jpeg"
+        }
+      ],
+      "shippingAddress": {
+        "city": "City",
+        "fullName": "Test User",
+        "phone": "9999999999",
+        "pincode": "123456",
+        "state": "State",
+        "addressLine1": "Street"
+      },
+      "paymentMethod": "cod",
+      "itemsPrice": 999,
+      "taxPrice": 179.82,
+      "shippingPrice": 50,
+      "discount": 0,
+      "totalPrice": 1228.82,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773381061058",
+      "createdAt": "2026-03-13T05:51:01.058Z",
+      "updatedAt": "2026-03-13T05:51:01.058Z"
+    },
+    {
+      "_id": "1773381784186",
+      "user": "1773380721995",
+      "items": [
+        {
+          "product": "prod_6",
+          "name": "Kids Cartoon T-Shirt",
+          "quantity": 1,
+          "size": "2-3Y",
+          "color": "Red",
+          "price": 499,
+          "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400"
+        },
+        {
+          "product": "prod_3",
+          "name": "Elegant Summer Dress",
+          "quantity": 1,
+          "size": "XS",
+          "color": "Floral",
+          "price": 2999,
+          "image": "https://images.pexels.com/photos/1055691/pexels-photo-1055691.jpeg"
+        },
+        {
+          "product": "prod_5",
+          "name": "Premium Sneakers",
+          "quantity": 1,
+          "size": "7",
+          "color": "White",
+          "price": 2999,
+          "image": "https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg"
+        },
+        {
+          "product": "prod_7",
+          "name": "Formal Blazer",
+          "quantity": 1,
+          "size": "S",
+          "color": "Black",
+          "price": 4499,
+          "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=400"
+        },
+        {
+          "product": "prod_8",
+          "name": "Polo T-Shirt",
+          "quantity": 1,
+          "size": "S",
+          "color": "Red",
+          "price": 1099,
+          "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?w=400"
+        },
+        {
+          "product": "prod_10",
+          "name": "Designer Saree",
+          "quantity": 1,
+          "size": "One Size",
+          "color": "Red",
+          "price": 6999,
+          "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=400"
+        },
+        {
+          "product": "prod_13",
+          "name": "Kids Denim Jeans",
+          "quantity": 1,
+          "size": "2-3Y",
+          "color": "Blue",
+          "price": 899,
+          "image": "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400"
+        },
+        {
+          "product": "prod_17",
+          "name": "Casual Loafers",
+          "quantity": 1,
+          "size": "7",
+          "color": "Brown",
+          "price": 2299,
+          "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773380835969",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "razorpay",
+      "itemsPrice": 22292,
+      "taxPrice": 4012.56,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 26304.56,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773381784184",
+      "createdAt": "2026-03-13T06:03:04.186Z",
+      "updatedAt": "2026-03-13T06:03:04.186Z"
+    },
+    {
+      "_id": "1773382481160",
+      "user": "1773380721995",
+      "items": [
+        {
+          "product": "prod_14",
+          "name": "Kids Party Dress",
+          "quantity": 1,
+          "size": "2-3Y",
+          "color": "Pink",
+          "price": 1499,
+          "image": "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?w=400"
+        },
+        {
+          "product": "prod_17",
+          "name": "Casual Loafers",
+          "quantity": 1,
+          "size": "7",
+          "color": "Brown",
+          "price": 2299,
+          "image": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=400"
+        },
+        {
+          "product": "prod_1",
+          "name": "Premium Cotton T-Shirt",
+          "quantity": 1,
+          "size": "S",
+          "color": "Black",
+          "price": 999,
+          "image": "https://images.pexels.com/photos/1232594/pexels-photo-1232594.jpeg"
+        },
+        {
+          "product": "prod_2",
+          "name": "Slim Fit Denim Jeans",
+          "quantity": 1,
+          "size": "28",
+          "color": "Blue",
+          "price": 1999,
+          "image": "https://images.pexels.com/photos/1598507/pexels-photo-1598507.jpeg"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773380835969",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "cod",
+      "itemsPrice": 6796,
+      "taxPrice": 1223.28,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 8019.28,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773382481159",
+      "createdAt": "2026-03-13T06:14:41.160Z",
+      "updatedAt": "2026-03-13T06:14:41.160Z"
+    },
+    {
+      "_id": "1773422385958",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_87",
+          "name": "Kids Tunic 20",
+          "quantity": 1,
+          "size": "12-13Y",
+          "color": "Blue",
+          "price": 509,
+          "image": "/images/products/kids/kids-023.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "cod",
+      "itemsPrice": 509,
+      "taxPrice": 91.61999999999999,
+      "shippingPrice": 50,
+      "discount": 0,
+      "totalPrice": 650.62,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773422385955",
+      "createdAt": "2026-03-13T17:19:45.958Z",
+      "updatedAt": "2026-03-13T17:19:45.958Z"
+    },
+    {
+      "_id": "1773641502865",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_70",
+          "name": "Kids Polo Tee 03",
+          "quantity": 1,
+          "size": "2-3Y",
+          "color": "Red",
+          "price": 1649,
+          "image": "/images/collections/kids/14.jpg"
+        },
+        {
+          "product": "prod_73",
+          "name": "Kids Denim Jacket 06",
+          "quantity": 1,
+          "size": "10-11Y",
+          "color": "Pink",
+          "price": 749,
+          "image": "/images/collections/kids/17.jpg"
+        },
+        {
+          "product": "prod_71",
+          "name": "Kids Hoodie 04",
+          "quantity": 1,
+          "size": "8-9Y",
+          "color": "Grey",
+          "price": 1614,
+          "image": "/images/collections/kids/15.jpg"
+        },
+        {
+          "product": "prod_76",
+          "name": "Kids Shorts 09",
+          "quantity": 1,
+          "size": "2-3Y",
+          "color": "Navy",
+          "price": 2024,
+          "image": "/images/collections/kids/2.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "cod",
+      "itemsPrice": 6036,
+      "taxPrice": 1086.48,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 7122.48,
+      "isPaid": false,
+      "orderStatus": "shipped",
+      "orderNumber": "EF-1773641502862",
+      "createdAt": "2026-03-16T06:11:42.865Z",
+      "updatedAt": "2026-03-16T06:14:47.082Z"
+    },
+    {
+      "_id": "1773919895859",
+      "user": "1773380721995",
+      "items": [
+        {
+          "product": "prod_18",
+          "name": "Men Classic Tee 01",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409,
+          "image": "/images/collections/men/men-6.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773380835969",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "upi_manual",
+      "paymentResult": {
+        "status": "paid",
+        "method": "upi_manual",
+        "provider": "upi",
+        "upi_reference": "1234567899"
+      },
+      "itemsPrice": 4409,
+      "taxPrice": 793.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5202.62,
+      "isPaid": true,
+      "orderStatus": "confirmed",
+      "orderNumber": "EF-1773919895855",
+      "createdAt": "2026-03-19T11:31:35.859Z",
+      "updatedAt": "2026-03-19T11:31:48.176Z",
+      "paidAt": "2026-03-19T11:31:48.173Z"
+    },
+    {
+      "_id": "1773938416887",
+      "user": "1773381106796",
+      "items": [
+        {
+          "product": "prod_1",
+          "name": "Premium Cotton T-Shirt",
+          "quantity": 1,
+          "size": "M",
+          "color": "Black",
+          "price": 999,
+          "image": "/images/collections/men/men-1.avif"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Test User",
+        "phone": "9999999999",
+        "addressLine1": "123 Test Street",
+        "addressLine2": "Suite 4",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": "380001"
+      },
+      "paymentMethod": "cod",
+      "paymentResult": {
+        "status": "pending",
+        "method": "cod"
+      },
+      "itemsPrice": 999,
+      "taxPrice": 179.82,
+      "shippingPrice": 50,
+      "discount": 0,
+      "totalPrice": 1228.82,
+      "isPaid": false,
+      "orderStatus": "shipped",
+      "orderNumber": "EF-1773938416885",
+      "createdAt": "2026-03-19T16:40:16.887Z",
+      "updatedAt": "2026-03-19T18:42:44.227Z"
+    },
+    {
+      "_id": "1773942199376",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_22",
+          "name": "Men Henley Tee 05",
+          "quantity": 1,
+          "size": "M",
+          "color": "Beige",
+          "price": 4959,
+          "image": "/images/collections/men/men-3.avif"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "razorpay_qr",
+      "paymentResult": {
+        "status": "pending",
+        "method": "razorpay_qr",
+        "provider": "razorpay"
+      },
+      "itemsPrice": 4959,
+      "taxPrice": 892.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5851.62,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773942199375",
+      "createdAt": "2026-03-19T17:43:19.376Z",
+      "updatedAt": "2026-03-19T17:43:19.376Z"
+    },
+    {
+      "_id": "1773942299086",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_22",
+          "name": "Men Henley Tee 05",
+          "quantity": 1,
+          "size": "M",
+          "color": "Beige",
+          "price": 4959,
+          "image": "/images/collections/men/men-3.avif"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "razorpay_checkout",
+      "paymentResult": {
+        "status": "created",
+        "method": "razorpay_checkout",
+        "provider": "razorpay"
+      },
+      "itemsPrice": 4959,
+      "taxPrice": 892.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5851.62,
+      "isPaid": false,
+      "orderStatus": "pending",
+      "orderNumber": "EF-1773942299085",
+      "createdAt": "2026-03-19T17:44:59.087Z",
+      "updatedAt": "2026-03-19T17:44:59.087Z"
+    },
+    {
+      "_id": "1773942304189",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_22",
+          "name": "Men Henley Tee 05",
+          "quantity": 1,
+          "size": "M",
+          "color": "Beige",
+          "price": 4959,
+          "image": "/images/collections/men/men-3.avif"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "razorpay_checkout",
+      "paymentResult": {
+        "status": "created",
+        "method": "razorpay_checkout",
+        "provider": "razorpay"
+      },
+      "itemsPrice": 4959,
+      "taxPrice": 892.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5851.62,
+      "isPaid": false,
+      "orderStatus": "processing",
+      "orderNumber": "EF-1773942304182",
+      "createdAt": "2026-03-19T17:45:04.189Z",
+      "updatedAt": "2026-03-19T18:42:16.352Z"
+    },
+    {
+      "_id": "1773942310338",
+      "user": "user_admin",
+      "items": [
+        {
+          "product": "prod_22",
+          "name": "Men Henley Tee 05",
+          "quantity": 1,
+          "size": "M",
+          "color": "Beige",
+          "price": 4959,
+          "image": "/images/collections/men/men-3.avif"
+        }
+      ],
+      "shippingAddress": {
+        "_id": "1773422370023",
+        "fullName": "panchal krishna",
+        "phone": "9499826467",
+        "addressLine1": "2008, bank road, ",
+        "addressLine2": "bhavsarvad",
+        "city": "mahemadabad",
+        "state": "gujarat",
+        "pincode": "387130",
+        "isDefault": false
+      },
+      "paymentMethod": "razorpay_qr",
+      "paymentResult": {
+        "status": "paid",
+        "method": "razorpay_qr",
+        "provider": "upi",
+        "upi_qr_image_url": "data:image/png;base64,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",
+        "upi_payment_url": "upi://pay?pa=elitefashion%40upi&pn=Elite+Fashion&am=5851.62&cu=INR&tn=Elite+Fashion+Order+EF-1773942310332&tr=EF-1773942310332",
+        "qr_source": "upi_local",
+        "upi_reference": "status-check-1"
+      },
+      "itemsPrice": 4959,
+      "taxPrice": 892.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5851.62,
+      "isPaid": true,
+      "orderStatus": "delivered",
+      "orderNumber": "EF-1773942310332",
+      "createdAt": "2026-03-19T17:45:10.338Z",
+      "updatedAt": "2026-03-19T18:42:32.797Z",
+      "paidAt": "2026-03-19T18:05:46.757Z",
+      "deliveredAt": 1773945752796
+    },
+    {
+      "_id": "1774173795479",
+      "user": "1774173791668",
+      "items": [
+        {
+          "product": "prod_18",
+          "name": "Men Classic Tee 01",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409,
+          "image": "/images/collections/men/men-6.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Presentation User",
+        "phone": "9876543210",
+        "addressLine1": "12 Demo Street",
+        "addressLine2": "Near City Center",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": "380001",
+        "isDefault": true
+      },
+      "paymentMethod": "cod",
+      "paymentResult": {
+        "status": "pending",
+        "method": "cod"
+      },
+      "itemsPrice": 4409,
+      "taxPrice": 793.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5202.62,
+      "isPaid": false,
+      "orderStatus": "confirmed",
+      "orderNumber": "EF-1774173795478",
+      "createdAt": "2026-03-22T10:03:15.479Z",
+      "updatedAt": "2026-03-22T10:03:15.722Z",
+      "emailNotification": {
+        "recipient": "presentation-1774173790311@example.com",
+        "status": "failed",
+        "errorCode": "EMAIL_CONFIG_MISSING",
+        "errorMessage": "Email service is not configured on the server. Set EMAIL_FROM in backend/.env before sending OTP emails.",
+        "lastAttemptAt": "2026-03-22T10:03:15.481Z"
+      }
+    },
+    {
+      "_id": "1774173888729",
+      "user": "1774173884924",
+      "items": [
+        {
+          "product": "prod_18",
+          "name": "Men Classic Tee 01",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409,
+          "image": "/images/collections/men/men-6.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Presentation User",
+        "phone": "9876543210",
+        "addressLine1": "12 Demo Street",
+        "addressLine2": "Near City Center",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": "380001",
+        "isDefault": true
+      },
+      "paymentMethod": "cod",
+      "paymentResult": {
+        "status": "pending",
+        "method": "cod"
+      },
+      "itemsPrice": 4409,
+      "taxPrice": 793.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5202.62,
+      "isPaid": false,
+      "orderStatus": "confirmed",
+      "orderNumber": "EF-1774173888728",
+      "createdAt": "2026-03-22T10:04:48.729Z",
+      "updatedAt": "2026-03-22T10:04:48.758Z",
+      "emailNotification": {
+        "recipient": "presentation-1774173883706@example.com",
+        "status": "failed",
+        "errorCode": "EMAIL_CONFIG_MISSING",
+        "errorMessage": "Email service is not configured on the server. Set EMAIL_FROM in backend/.env before sending OTP emails.",
+        "lastAttemptAt": "2026-03-22T10:04:48.731Z"
+      }
+    },
+    {
+      "_id": "1774173971807",
+      "user": "1774173967920",
+      "items": [
+        {
+          "product": "prod_18",
+          "name": "Men Classic Tee 01",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409,
+          "image": "/images/collections/men/men-6.jpg"
+        }
+      ],
+      "shippingAddress": {
+        "fullName": "Presentation User",
+        "phone": "9876543210",
+        "addressLine1": "12 Demo Street",
+        "addressLine2": "Near City Center",
+        "city": "Ahmedabad",
+        "state": "Gujarat",
+        "pincode": "380001",
+        "isDefault": true
+      },
+      "paymentMethod": "cod",
+      "paymentResult": {
+        "status": "pending",
+        "method": "cod"
+      },
+      "itemsPrice": 4409,
+      "taxPrice": 793.62,
+      "shippingPrice": 0,
+      "discount": 0,
+      "totalPrice": 5202.62,
+      "isPaid": false,
+      "orderStatus": "confirmed",
+      "orderNumber": "EF-1774173971806",
+      "createdAt": "2026-03-22T10:06:11.807Z",
+      "updatedAt": "2026-03-22T10:06:11.826Z",
+      "emailNotification": {
+        "recipient": "presentation-1774173966254@example.com",
+        "status": "failed",
+        "errorCode": "EMAIL_CONFIG_MISSING",
+        "errorMessage": "Email service is not configured on the server. Set EMAIL_FROM in backend/.env before sending OTP emails.",
+        "lastAttemptAt": "2026-03-22T10:06:11.808Z"
+      }
+    }
+  ],
+  "carts": [
+    {
+      "_id": "1773380722066",
+      "user": "1773380721995",
+      "items": [],
+      "totalAmount": 0,
+      "createdAt": "2026-03-13T05:45:22.066Z",
+      "updatedAt": "2026-03-19T11:31:49.873Z"
+    },
+    {
+      "_id": "1773387480106",
+      "user": "user_admin",
+      "items": [],
+      "totalAmount": 0,
+      "createdAt": "2026-03-13T07:38:00.106Z",
+      "updatedAt": "2026-03-19T18:05:48.907Z"
+    },
+    {
+      "_id": "1774173793789",
+      "user": "1774173791668",
+      "items": [
+        {
+          "_id": "1774173795442",
+          "product": "prod_18",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409
+        }
+      ],
+      "totalAmount": 4409,
+      "createdAt": "2026-03-22T10:03:13.790Z",
+      "updatedAt": "2026-03-22T10:03:15.444Z"
+    },
+    {
+      "_id": "1774173886960",
+      "user": "1774173884924",
+      "items": [
+        {
+          "_id": "1774173888695",
+          "product": "prod_18",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409
+        }
+      ],
+      "totalAmount": 4409,
+      "createdAt": "2026-03-22T10:04:46.960Z",
+      "updatedAt": "2026-03-22T10:04:48.696Z"
+    },
+    {
+      "_id": "1774173970069",
+      "user": "1774173967920",
+      "items": [
+        {
+          "_id": "1774173971779",
+          "product": "prod_18",
+          "quantity": 1,
+          "size": "XXL",
+          "color": "White",
+          "price": 4409
+        }
+      ],
+      "totalAmount": 4409,
+      "createdAt": "2026-03-22T10:06:10.069Z",
+      "updatedAt": "2026-03-22T10:06:11.781Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "_id": "1773418966271",
+      "user": "user_admin",
+      "products": [],
+      "createdAt": "2026-03-13T16:22:46.271Z",
+      "updatedAt": "2026-03-13T16:22:46.271Z"
+    }
+  ],
+  "reviews": [],
+  "coupons": [],
+  "auditLogs": [
+    {
+      "_id": "1773641681908",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773641502865",
+      "details": {
+        "from": "pending",
+        "to": "processing"
+      },
+      "createdAt": "2026-03-16T06:14:41.909Z",
+      "updatedAt": "2026-03-16T06:14:41.909Z"
+    },
+    {
+      "_id": "1773641687089",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773641502865",
+      "details": {
+        "from": "processing",
+        "to": "shipped"
+      },
+      "createdAt": "2026-03-16T06:14:47.089Z",
+      "updatedAt": "2026-03-16T06:14:47.089Z"
+    },
+    {
+      "_id": "1773945733653",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773942310338",
+      "details": {
+        "from": "confirmed",
+        "to": "processing"
+      },
+      "createdAt": "2026-03-19T18:42:13.653Z",
+      "updatedAt": "2026-03-19T18:42:13.653Z"
+    },
+    {
+      "_id": "1773945736359",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773942304189",
+      "details": {
+        "from": "pending",
+        "to": "processing"
+      },
+      "createdAt": "2026-03-19T18:42:16.359Z",
+      "updatedAt": "2026-03-19T18:42:16.359Z"
+    },
+    {
+      "_id": "1773945752803",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773942310338",
+      "details": {
+        "from": "processing",
+        "to": "delivered"
+      },
+      "createdAt": "2026-03-19T18:42:32.803Z",
+      "updatedAt": "2026-03-19T18:42:32.803Z"
+    },
+    {
+      "_id": "1773945764234",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "order.status.updated",
+      "targetType": "order",
+      "targetId": "1773938416887",
+      "details": {
+        "from": "pending",
+        "to": "shipped"
+      },
+      "createdAt": "2026-03-19T18:42:44.234Z",
+      "updatedAt": "2026-03-19T18:42:44.234Z"
+    },
+    {
+      "_id": "1781709125637",
+      "actorId": "user_admin",
+      "actorEmail": "admin@elitefashion.com",
+      "action": "user.bulk.activated",
+      "targetType": "user",
+      "targetId": "all-users",
+      "details": {
+        "updatedCount": 0
+      },
+      "createdAt": "2026-06-17T15:12:05.647Z",
+      "updatedAt": "2026-06-17T15:12:05.647Z"
+    }
+  ],
+  "returnRequests": [
+    {
+      "_id": "1773920796199",
+      "requestNumber": "RR-1773920796196-4918",
+      "orderNumber": "EF-TEST-1001",
+      "requestType": "return",
+      "reason": "changed_mind",
+      "replacementPreference": "",
+      "details": "Need to return this item.",
+      "conditionConfirmed": true,
+      "status": "submitted",
+      "supportEmail": "elitefahiom29@gmail.com",
+      "notificationSent": false,
+      "createdAt": "2026-03-19T11:46:36.199Z",
+      "updatedAt": "2026-03-19T11:46:36.199Z"
+    },
+    {
+      "_id": "1773920884559",
+      "requestNumber": "RR-1773920884555-6465",
+      "orderNumber": "#EF-1773919895855",
+      "requestType": "return",
+      "reason": "changed_mind",
+      "replacementPreference": "",
+      "details": "change mind",
+      "conditionConfirmed": true,
+      "status": "submitted",
+      "supportEmail": "elitefahiom29@gmail.com",
+      "notificationSent": false,
+      "createdAt": "2026-03-19T11:48:04.559Z",
+      "updatedAt": "2026-03-19T11:48:04.559Z"
+    }
+  ]
+}

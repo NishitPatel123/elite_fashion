@@ -1,0 +1,18 @@
+{
+  "watch": [
+    "*.js",
+    "config/**/*.js",
+    "controllers/**/*.js",
+    "middleware/**/*.js",
+    "models/**/*.js",
+    "routes/**/*.js",
+    "utils/**/*.js"
+  ],
+  "ignore": [
+    "data/mockdb.json",
+    "uploads/**",
+    ".devserver.out.log",
+    ".devserver.err.log"
+  ],
+  "ext": "js,json"
+}
